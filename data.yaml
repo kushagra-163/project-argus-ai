@@ -1,0 +1,10 @@
+path: D:/project_argus/dataset
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  0: Defect_Class_1
+  1: Defect_Class_2
+  2: Defect_Class_3
+  3: Defect_Class_4

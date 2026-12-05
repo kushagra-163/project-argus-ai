@@ -1,0 +1,79 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets
+dataset/
+dataset_*/
+data/*
+!data/train_images/
+!data/test_images/
+data/train_images/*
+data/test_images/*
+!data/train_images/ffff4eaa8.jpg
+!data/train_images/ffffd67df.jpg
+
+# Models and training experiments
+runs/
+weights/
+*.pt
+!models/
+!models/argus_yolov8m_e7_best.pt
+comparison_e5_e7/
+threshold_predictions/
+logs/
+exports/
+
+# Experimental scripts and backups
+*_backup*.py
+*_before_*.py
+analyze_*.py
+audit_*.py
+class1_error_summary*.py
+compare_*.py
+evaluate_*.py
+test_*.py
+verify_*.py
+prepare_e2.py
+repair_missing_predictions.py
+draw_gt.py
+loop_test.py
+backup code dashboard.txt
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+README_backup_*.md
+temp_report_frame.jpg
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Old dashboard versions
+src/evaluation/dashboard_app_*.py
+
+# Project report and template
+Final_Year_Project_Report_AIDS/
+Sample_Report_Template/
+
+# Unused and experimental files
+index.html
+save_predictions.py
+threshold_test.py

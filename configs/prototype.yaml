@@ -1,0 +1,8 @@
+path: D:/project_argus/dataset_prototype
+train: images/train
+val: images/val
+
+names:
+  0: crazing
+  1: inclusion_patches
+  2: pitted_scaled_surface
